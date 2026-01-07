@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingChatbot.API", "BankingChatbot.API\BankingChatbot.API.csproj", "{055C9BC7-AA79-4D5A-B195-EA70FD2593B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingChatbot.Business", "BankingChatbot.Business\BankingChatbot.Business.csproj", "{603112AA-D912-4F9C-90FB-8A41AC8E49B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingChatbot.DataLayer", "BankingChatbot.DataLayer\BankingChatbot.DataLayer.csproj", "{71FDF285-2D08-421F-8A45-B66DE127AC37}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{055C9BC7-AA79-4D5A-B195-EA70FD2593B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{055C9BC7-AA79-4D5A-B195-EA70FD2593B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{055C9BC7-AA79-4D5A-B195-EA70FD2593B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{055C9BC7-AA79-4D5A-B195-EA70FD2593B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{603112AA-D912-4F9C-90FB-8A41AC8E49B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{603112AA-D912-4F9C-90FB-8A41AC8E49B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{603112AA-D912-4F9C-90FB-8A41AC8E49B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{603112AA-D912-4F9C-90FB-8A41AC8E49B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71FDF285-2D08-421F-8A45-B66DE127AC37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71FDF285-2D08-421F-8A45-B66DE127AC37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71FDF285-2D08-421F-8A45-B66DE127AC37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71FDF285-2D08-421F-8A45-B66DE127AC37}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C54FA3FD-B221-44FC-82F3-88837F3F616F}
+	EndGlobalSection
+EndGlobal
